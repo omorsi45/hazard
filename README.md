@@ -1,6 +1,12 @@
+<div align="center">
+
 # Hazard
 
-Hazard selects the tests a diff could break, runs only those, and falls back to the full suite, with a recorded reason, whenever it cannot trust its own selection.
+**Hazard selects the tests a diff could break, runs only those, and falls back to the full suite, with a recorded reason, whenever it cannot trust its own selection.**
+
+</div>
+
+---
 
 It is a command line tool and Go library for Go and Python repositories, released under the Apache License 2.0.
 
